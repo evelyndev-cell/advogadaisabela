@@ -879,12 +879,12 @@ address { font-style: normal; }
   overflow: hidden;
 }
 
-/* Card gradient variants — fundos claros da paleta, alta legibilidade sobre navy */
-.area-ci--a { background: linear-gradient(148deg, #EAE4D5 0%, #D6CEBE 100%); }
-.area-ci--b { background: linear-gradient(148deg, #C8D2BC 0%, #AAB89A 100%); }
-.area-ci--c { background: linear-gradient(148deg, #E4D0CE 0%, #CCBAB6 100%); }
-.area-ci--d { background: linear-gradient(148deg, #DDD2CC 0%, #C0B0A8 100%); }
-.area-ci--e { background: linear-gradient(148deg, #CBBFBC 0%, #B0A29E 100%); }
+/* Card gradient variants — marfim quente uniforme, harmonioso com toda a paleta */
+.area-ci--a { background: linear-gradient(148deg, #EDE7D8 0%, #DBD2C0 100%); }
+.area-ci--b { background: linear-gradient(148deg, #EBE5D5 0%, #D9D0BE 100%); }
+.area-ci--c { background: linear-gradient(148deg, #EDE6D6 0%, #DAD1BF 100%); }
+.area-ci--d { background: linear-gradient(148deg, #ECE5D4 0%, #D8CFBD 100%); }
+.area-ci--e { background: linear-gradient(148deg, #EAE4D3 0%, #D7CEBB 100%); }
 
 /* ══════════════════════════════════════════════
    DIFERENCIAIS
@@ -1446,6 +1446,18 @@ address { font-style: normal; }
   .step-dot { display: none; }
 
   .sobre-title { font-size: 36px; }
+
+  /* Textos explicativos no mobile — Playfair Display para maior legibilidade */
+  .hero-sub,
+  .sobre-text,
+  .step-body p,
+  .faq-a p,
+  .dif-card p,
+  .area-card-label p { font-family: var(--font-number); }
+  .hero-sub    { font-size: 17px; line-height: 1.65; }
+  .sobre-text  { font-size: 17px; line-height: 1.8; }
+  .step-body p { font-size: 15px; }
+  .faq-a p     { font-size: 16px; }
 
   .faq-q { font-size: 16px; padding: 18px 20px; }
   .faq-item.open .faq-a { padding: 0 20px 20px; }
