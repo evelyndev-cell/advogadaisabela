@@ -21,8 +21,8 @@
   --nude:        #EBCCC7;   /* accent — era rosa nude, agora blush */
   --rose:        #C4ABA7;   /* accent mid — era rosé, agora dusty-rose */
   --text:        #595959;
-  --text-soft:   #7A7878;
-  --text-light:  #A0A09E;
+  --text-soft:   #545252;
+  --text-light:  #706E6D;
 
   --font-title: 'Stardom', Georgia, serif;
   --font-body:  'Cormorant Garamond', Georgia, serif;
@@ -869,7 +869,7 @@ address { font-style: normal; }
 .area-card-label p {
   font-family: var(--font-body);
   font-size: 12px;
-  color: rgba(255,255,255,.52);
+  color: rgba(255,255,255,.80);
   line-height: 1.4;
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -877,12 +877,12 @@ address { font-style: normal; }
   overflow: hidden;
 }
 
-/* Card gradient variants */
-.area-ci--a { background: linear-gradient(148deg, #232580 0%, #161861 100%); }
-.area-ci--b { background: linear-gradient(148deg, #4d4b72 0%, #1d1b60 100%); }
-.area-ci--c { background: linear-gradient(148deg, #60708a 0%, #3a4870 100%); }
-.area-ci--d { background: linear-gradient(148deg, #8e6f6b 0%, #4c3a58 100%); }
-.area-ci--e { background: linear-gradient(148deg, #b89a96 0%, #6b4a58 100%); }
+/* Card gradient variants — paleta sage/rosé/teal, distintos do fundo navy */
+.area-ci--a { background: linear-gradient(148deg, #2E4A7A 0%, #1A3060 100%); }
+.area-ci--b { background: linear-gradient(148deg, #3D6A58 0%, #254840 100%); }
+.area-ci--c { background: linear-gradient(148deg, #6A5878 0%, #483858 100%); }
+.area-ci--d { background: linear-gradient(148deg, #7A5850 0%, #583840 100%); }
+.area-ci--e { background: linear-gradient(148deg, #7A5848 0%, #504038 100%); }
 
 /* ══════════════════════════════════════════════
    DIFERENCIAIS
@@ -1331,7 +1331,6 @@ address { font-style: normal; }
   color: var(--text-light);
   line-height: 1.7;
   padding-bottom: 24px;
-  opacity: .7;
 }
 
 /* ══════════════════════════════════════════════
